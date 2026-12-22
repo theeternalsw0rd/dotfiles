@@ -23,6 +23,7 @@ fish_vi_key_bindings insert
 set -U fish_greeting ""
 
 set -gx PATH "$HOME/.local/bin" $PATH
+set -gx PATH "$HOME/.laravel/bin" $PATH
 
 alias which=type
 alias multiplex="tmux -u a || tmux -u"
