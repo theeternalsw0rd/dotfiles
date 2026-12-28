@@ -106,7 +106,7 @@ if($IsWindows) {
       Write-Host "Invalid architecture: $arch. Supported architectures are x64, x86, arm64."
       return
     }
-    $vcvarsall = "C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Auxiliary\Build\vcvarsall.bat"
+    $vcvarsall = "C:\Program Files\Microsoft Visual Studio\18\Community\VC\Auxiliary\Build\vcvarsall.bat"
     if (Test-Path $vcvarsall) {
       Invoke-CmdScript "$vcvarsall" $arch
       Write-Host "Visual Studio environment variables loaded for $arch."
